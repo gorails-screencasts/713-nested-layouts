@@ -1,0 +1,13 @@
+<%= content_for :content do %>
+  <section>
+    <nav>
+      <%= content_for?(:sidebar) ? yield(:sidebar) : "Sidebar Navigation" %>
+    </nav>
+
+    <main>
+      <%= yield %>
+    </main>
+  </section>
+<% end %>
+
+<%= render template: "layouts/application" %>
